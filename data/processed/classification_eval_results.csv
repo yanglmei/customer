@@ -1,0 +1,51 @@
+﻿id,customer_query,query_type,intent_category,intent,predicted_query_type,correct
+ecomm_178edb09,Tell me about this product: gift for a friends pantry,general_inquiry,order_management,reorder_assistance,product_info,False
+ecomm_d3868af7,can uhelp me to change a product of purchase ORD-34568662,billing,returns_exchanges,exchange_request,billing,True
+ecomm_ebf0d6cf,I need more of the Beantown Tea & Spices - Ginger Peach Black Tea. Gourmet Loose Leaf Black Tea. 100% Natural. (4 oz.) I ordered before.,general_inquiry,order_management,reorder_assistance,product_info,False
+ecomm_b82f8547,"I'm absolutely furious about the Quaker Oats 2kg I received from order ORD-29047! This is completely unacceptable. The packaging was torn, and the oats inside were practically spilling out. What kind of quality control are you running? I demand a full refund or a replacement immediately!",complaint,customer_support,complaint_handling,complaint,True
+ecomm_dea306ec,where could i mae fucking transfers,billing,customer_support,payment_issues,billing,True
+ecomm_98ce463c,Tell me about: Potty Training Watch for Kids V2 – A Water Resistant Potty Reminder Device for Boys and Girls to Train Your Toddler with Fun/Musical and Vibration Interval Reminders with Potty Training eBook (Pink),product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_4a8ad820,Tell me about this product: Amp AC current clamp,product_info,product_discovery,bundle_suggestions,product_info,True
+ecomm_904690a0,i got to make payments how could i do ti,billing,customer_support,payment_issues,billing,True
+ecomm_57685400,"I have to make fucking transfers, can you help me?",billing,customer_support,payment_issues,out_of_scope,False
+ecomm_2e24fc9c,"Hey, can you help me compare the Bajaj Electricals Geyser 15L with the IFB 25L Convection Microwave? I'm looking for something around ₹999.",product_info,product_discovery,product_comparison,product_info,True
+ecomm_84b99f0b,i have to make transfers canya help me,billing,customer_support,payment_issues,out_of_scope,False
+ecomm_e683fd55,"Hey, my oversized hoodie from H&M just arrived, order ORD-23392. It's not oversized at all, actually it's way too small!",complaint,customer_support,complaint_handling,complaint,True
+ecomm_aee92a42,Tell me about this product: Had to have memory of my mom,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_bab169d8,I am trying to remove a product from order ORD-58068073,billing,returns_exchanges,exchange_request,billing,True
+ecomm_2c7613f0,I need more of the Lifegard Aquatics (2 Pack) 3/4-Inch Double Threaded Bulkheads I ordered before.,general_inquiry,order_management,reorder_assistance,billing,False
+ecomm_6d71f1b1,Tell me about this product: Fun game,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_f58ecc68,Tell me about this product: these tuners are so great! easy to read as you tune your guitar,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_889b95c2,i need help making fucking payments,billing,customer_support,payment_issues,billing,True
+ecomm_2bdd3f1e,I can't modify the delivery address,general_inquiry,customer_support,account_management,billing,False
+ecomm_d538581e,Tell me about this product: Great straightener for all hair types!,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_66ec6f88,Tell me about this product: Five Stars,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_b96ea12c,Tell me about this product: Beautiful fine quality handcrafted bracelets.,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_cc2006b5,"Good morning. I am very interested in purchasing the Trek Marlin 5 Mountain Bike, but I have a few questions before I finalize my decision. Could you please clarify if this model comes pre-assembled, or will I need to perform some assembly upon delivery? Furthermore, I'd like to know about the warranty coverage provided for the frame and components. Finally, what is the estimated delivery timeframe for this specific bicycle to the 90210 zip code?",general_inquiry,general_info,faq_answering,product_info,False
+ecomm_75404f2b,"my address has changed, I need help modifying it",general_inquiry,customer_support,account_management,billing,False
+ecomm_954ddeff,I am trying to hcange some articles of purchase ORD-98878049,billing,returns_exchanges,exchange_request,billing,True
+ecomm_97d98b41,Show me something similar to: Columbia Challenger windbreaker pullover in navy,product_info,product_discovery,similarity_search,product_info,True
+ecomm_21736403,"Tell me about this product: Great lights, stays lit and bright for at least 6hrs",product_info,product_discovery,bundle_suggestions,product_info,True
+ecomm_3beef075,"Hey, my Secretlab chair just arrived and the armrest is all wobbly. My order ID was ORD-61668, can someone help me out with this?",complaint,customer_support,complaint_handling,complaint,True
+ecomm_af1044a9,can you help me canceling purchase ORD-19461702?,billing,order_management,order_cancellation,billing,True
+ecomm_b1958891,"I need more of the Mouth-Puckering Candy 4-Flavor Variety: Ten 0.5 oz Packets Each of Original, Watermelon, Lemonade, and Wildberry in a BlackTie Box (40 Items Total) I ordered before.",general_inquiry,order_management,reorder_assistance,billing,False
+ecomm_e99b9d9f,Tell me about this product: Five Stars,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_3c82db68,"I need more of the Spaw by Westex Deluxe Pet Sofa cover, I ordered before.",general_inquiry,order_management,reorder_assistance,billing,False
+ecomm_173e881d,Tell me about this product: Love the convenience.,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_b92cdaf9,"Hey, my recent Campingaz stove just arrived and it's missing the gas connector. My order ID is ORD-20529.",complaint,customer_support,complaint_handling,complaint,True
+ecomm_ecbf2794,"I placed na order, I need assistance to cancel it",billing,order_management,order_cancellation,billing,True
+ecomm_bb011489,Tell me about this product: Five Stars,general_inquiry,order_management,reorder_assistance,product_info,False
+ecomm_a7eb79e5,Tell me about this product: Perfect gift for my cat-loving boss,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_f51d564e,can ya help me cancelling an online order,billing,order_management,order_cancellation,billing,True
+ecomm_c8d55409,"I am absolutely furious with this Godrej refrigerator! It's been less than a month since I received it, order ID ORD-53769, and it's already making a goddamn rattling noise that's driving me insane. I paid good money for this appliance, and I expect it to work properly, not sound like it's falling apart. This is completely unacceptable, and I demand a solution immediately!",complaint,customer_support,complaint_handling,complaint,True
+ecomm_b1224d42,Return ORD-93065?,billing,returns_exchanges,return_refund,billing,True
+ecomm_615766c7,Tell me about this product: My favorite!,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_a73d3ad8,I need assistance to cancel order ORD-67738851,billing,order_management,order_cancellation,billing,True
+ecomm_d2da85ec,Tell me about: Alpinestars SP-1 Men's Street Motorcycle Gloves - Black / 3X-Large,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_37ea9e7c,"Hey, my HyperX Cloud Alpha S headset from order ORD-47294 just stopped working after only a month. This is super frustrating, can you help me out?",complaint,customer_support,complaint_handling,complaint,True
+ecomm_1e1765a6,assistance cancelling purchase ORD-49219254,billing,order_management,order_cancellation,billing,True
+ecomm_a552d186,"Hey, I need to cancel my order for the Tata AIA Treadmill T300, order ID ORD-75817. Something came up!",billing,order_management,order_cancellation,billing,True
+ecomm_9d8578c6,have problems with canceling order ORD-27746635,billing,order_management,order_cancellation,billing,True
+ecomm_021227a7,i purchased a fucking product bug i chose a wrong size i need to modify my fucking online order,billing,returns_exchanges,exchange_request,billing,True
+ecomm_dea67395,Tell me about this product: Best band for iwatch,product_info,product_discovery,product_detail_qa,product_info,True
+ecomm_d1034188,"I want to cancel an online order, could you help me?",billing,order_management,order_cancellation,billing,True

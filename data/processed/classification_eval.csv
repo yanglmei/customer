@@ -1,0 +1,503 @@
+﻿id,customer_query,query_type,intent_category,intent
+ecomm_178edb09,Tell me about this product: gift for a friends pantry,general_inquiry,order_management,reorder_assistance
+ecomm_d3868af7,can uhelp me to change a product of purchase ORD-34568662,billing,returns_exchanges,exchange_request
+ecomm_ebf0d6cf,I need more of the Beantown Tea & Spices - Ginger Peach Black Tea. Gourmet Loose Leaf Black Tea. 100% Natural. (4 oz.) I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_b82f8547,"I'm absolutely furious about the Quaker Oats 2kg I received from order ORD-29047! This is completely unacceptable. The packaging was torn, and the oats inside were practically spilling out. What kind of quality control are you running? I demand a full refund or a replacement immediately!",complaint,customer_support,complaint_handling
+ecomm_dea306ec,where could i mae fucking transfers,billing,customer_support,payment_issues
+ecomm_98ce463c,Tell me about: Potty Training Watch for Kids V2 – A Water Resistant Potty Reminder Device for Boys and Girls to Train Your Toddler with Fun/Musical and Vibration Interval Reminders with Potty Training eBook (Pink),product_info,product_discovery,product_detail_qa
+ecomm_4a8ad820,Tell me about this product: Amp AC current clamp,product_info,product_discovery,bundle_suggestions
+ecomm_904690a0,i got to make payments how could i do ti,billing,customer_support,payment_issues
+ecomm_57685400,"I have to make fucking transfers, can you help me?",billing,customer_support,payment_issues
+ecomm_2e24fc9c,"Hey, can you help me compare the Bajaj Electricals Geyser 15L with the IFB 25L Convection Microwave? I'm looking for something around ₹999.",product_info,product_discovery,product_comparison
+ecomm_84b99f0b,i have to make transfers canya help me,billing,customer_support,payment_issues
+ecomm_e683fd55,"Hey, my oversized hoodie from H&M just arrived, order ORD-23392. It's not oversized at all, actually it's way too small!",complaint,customer_support,complaint_handling
+ecomm_aee92a42,Tell me about this product: Had to have memory of my mom,product_info,product_discovery,product_detail_qa
+ecomm_bab169d8,I am trying to remove a product from order ORD-58068073,billing,returns_exchanges,exchange_request
+ecomm_2c7613f0,I need more of the Lifegard Aquatics (2 Pack) 3/4-Inch Double Threaded Bulkheads I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_6d71f1b1,Tell me about this product: Fun game,product_info,product_discovery,product_detail_qa
+ecomm_f58ecc68,Tell me about this product: these tuners are so great! easy to read as you tune your guitar,product_info,product_discovery,product_detail_qa
+ecomm_889b95c2,i need help making fucking payments,billing,customer_support,payment_issues
+ecomm_2bdd3f1e,I can't modify the delivery address,general_inquiry,customer_support,account_management
+ecomm_d538581e,Tell me about this product: Great straightener for all hair types!,product_info,product_discovery,product_detail_qa
+ecomm_66ec6f88,Tell me about this product: Five Stars,product_info,product_discovery,product_detail_qa
+ecomm_b96ea12c,Tell me about this product: Beautiful fine quality handcrafted bracelets.,product_info,product_discovery,product_detail_qa
+ecomm_cc2006b5,"Good morning. I am very interested in purchasing the Trek Marlin 5 Mountain Bike, but I have a few questions before I finalize my decision. Could you please clarify if this model comes pre-assembled, or will I need to perform some assembly upon delivery? Furthermore, I'd like to know about the warranty coverage provided for the frame and components. Finally, what is the estimated delivery timeframe for this specific bicycle to the 90210 zip code?",general_inquiry,general_info,faq_answering
+ecomm_75404f2b,"my address has changed, I need help modifying it",general_inquiry,customer_support,account_management
+ecomm_954ddeff,I am trying to hcange some articles of purchase ORD-98878049,billing,returns_exchanges,exchange_request
+ecomm_97d98b41,Show me something similar to: Columbia Challenger windbreaker pullover in navy,product_info,product_discovery,similarity_search
+ecomm_21736403,"Tell me about this product: Great lights, stays lit and bright for at least 6hrs",product_info,product_discovery,bundle_suggestions
+ecomm_3beef075,"Hey, my Secretlab chair just arrived and the armrest is all wobbly. My order ID was ORD-61668, can someone help me out with this?",complaint,customer_support,complaint_handling
+ecomm_af1044a9,can you help me canceling purchase ORD-19461702?,billing,order_management,order_cancellation
+ecomm_b1958891,"I need more of the Mouth-Puckering Candy 4-Flavor Variety: Ten 0.5 oz Packets Each of Original, Watermelon, Lemonade, and Wildberry in a BlackTie Box (40 Items Total) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_e99b9d9f,Tell me about this product: Five Stars,product_info,product_discovery,product_detail_qa
+ecomm_3c82db68,"I need more of the Spaw by Westex Deluxe Pet Sofa cover, I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_173e881d,Tell me about this product: Love the convenience.,product_info,product_discovery,product_detail_qa
+ecomm_b92cdaf9,"Hey, my recent Campingaz stove just arrived and it's missing the gas connector. My order ID is ORD-20529.",complaint,customer_support,complaint_handling
+ecomm_ecbf2794,"I placed na order, I need assistance to cancel it",billing,order_management,order_cancellation
+ecomm_bb011489,Tell me about this product: Five Stars,general_inquiry,order_management,reorder_assistance
+ecomm_a7eb79e5,Tell me about this product: Perfect gift for my cat-loving boss,product_info,product_discovery,product_detail_qa
+ecomm_f51d564e,can ya help me cancelling an online order,billing,order_management,order_cancellation
+ecomm_c8d55409,"I am absolutely furious with this Godrej refrigerator! It's been less than a month since I received it, order ID ORD-53769, and it's already making a goddamn rattling noise that's driving me insane. I paid good money for this appliance, and I expect it to work properly, not sound like it's falling apart. This is completely unacceptable, and I demand a solution immediately!",complaint,customer_support,complaint_handling
+ecomm_b1224d42,Return ORD-93065?,billing,returns_exchanges,return_refund
+ecomm_615766c7,Tell me about this product: My favorite!,product_info,product_discovery,product_detail_qa
+ecomm_a73d3ad8,I need assistance to cancel order ORD-67738851,billing,order_management,order_cancellation
+ecomm_d2da85ec,Tell me about: Alpinestars SP-1 Men's Street Motorcycle Gloves - Black / 3X-Large,product_info,product_discovery,product_detail_qa
+ecomm_37ea9e7c,"Hey, my HyperX Cloud Alpha S headset from order ORD-47294 just stopped working after only a month. This is super frustrating, can you help me out?",complaint,customer_support,complaint_handling
+ecomm_1e1765a6,assistance cancelling purchase ORD-49219254,billing,order_management,order_cancellation
+ecomm_a552d186,"Hey, I need to cancel my order for the Tata AIA Treadmill T300, order ID ORD-75817. Something came up!",billing,order_management,order_cancellation
+ecomm_9d8578c6,have problems with canceling order ORD-27746635,billing,order_management,order_cancellation
+ecomm_021227a7,i purchased a fucking product bug i chose a wrong size i need to modify my fucking online order,billing,returns_exchanges,exchange_request
+ecomm_dea67395,Tell me about this product: Best band for iwatch,product_info,product_discovery,product_detail_qa
+ecomm_d1034188,"I want to cancel an online order, could you help me?",billing,order_management,order_cancellation
+ecomm_e0a5d4a7,"Hey, I need to return the ""Atomic Habits"" book I bought, order ORD-15082. How do I go about getting a refund?",billing,returns_exchanges,return_refund
+ecomm_461806e6,Serum damaged. Order ORD-52788.,complaint,customer_support,complaint_handling
+ecomm_f2d5e21b,My Xbox Series X came with a pretty noticeable scratch on the front. I'm wondering what can be done about this.,complaint,customer_support,complaint_handling
+ecomm_a6bbb7bc,"Hey, can you compare the Dewalt 18V Cordless Screwdriver with a Makita Angle Grinder for me? I'm trying to decide which one to get.",product_info,product_discovery,product_comparison
+ecomm_8b5194ff,"Hey, my order ORD-42796 for the Kraft Seeds Flower Mix arrived, but it looks like the packaging is all ripped open. Can you help me out with this?",complaint,customer_support,complaint_handling
+ecomm_6fc7da1f,can uhelp me updating my online order before usend it,billing,returns_exchanges,exchange_request
+ecomm_06e0e75b,I want to file a formal complaint about the Trixie Dog Leash. This is unacceptable and I expect a resolution immediately.,complaint,customer_support,complaint_handling
+ecomm_7736725b,i bought a product but i chose a wrong color how culd i update my online order,billing,returns_exchanges,exchange_request
+ecomm_aa66fdca,I ordered a Lakme 9to5 Lipstick (Order ID: ORD-87725) and it arrived completely broken. I need to get this sorted out.,complaint,customer_support,complaint_handling
+ecomm_fbebb145,I cannot afford order ORD-48735270,billing,order_management,order_cancellation
+ecomm_045fc3b6,Drill specs?,product_info,product_discovery,product_detail_qa
+ecomm_e410f322,Tell me about this product: Well made,general_inquiry,order_management,reorder_assistance
+ecomm_c33a9ae4,i dont know what i have to do to update my shipping address,general_inquiry,customer_support,account_management
+ecomm_236c92fd,Tell me about this product: Love!,product_info,product_discovery,product_detail_qa
+ecomm_4c0b5356,wanna check under which circumstances can i ask for a refund,billing,returns_exchanges,return_refund
+ecomm_397c7f9b,"Yeah, it's ORD-15821. I bought an Elgato Stream Deck MK2, but I actually want to return it and get a refund.",billing,returns_exchanges,return_refund
+ecomm_bd32cdef,Tell me about: Easter Party Paper Hand Towels for Bathroom Decor Guest Towels Disposable Easter Decorations and Dinner Napkins Easter Eggs Theme Pak 32,product_info,product_discovery,bundle_suggestions
+ecomm_c43cda9e,help me change purchase ORD-56499638,billing,returns_exchanges,exchange_request
+ecomm_536f271c,"The battery life on this laptop is absolutely terrible, it barely lasts a couple of hours and I just got it. I want to complain about it.",complaint,customer_support,complaint_handling
+ecomm_8fb9937a,"I have to add a fucking item to the basket, could you help me?",product_info,product_discovery,product_search
+ecomm_04817598,Tell me about this product: Delicious,general_inquiry,order_management,reorder_assistance
+ecomm_87bf4e05,"my bloody delivery address changed, can I update it?",general_inquiry,customer_support,account_management
+ecomm_eb9d7c02,"I need more of the Bark Lover Dog Seat Cover for Front Seat, Durable Waterproof Seat Protector, Scratch and Nonslip Dog Car Seat Cover for Front & Back Seat for Dogs Kids, Universal Size (1 Pack, Grey) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_a800be3d,Tell me about this product: Love this cookie mix,general_inquiry,order_management,reorder_assistance
+ecomm_002ce8dd,Tell me about this product: Nothing better,general_inquiry,order_management,reorder_assistance
+ecomm_28aca3c0,Tell me about this product: Awesome box,general_inquiry,order_management,reorder_assistance
+ecomm_cfe6e014,how do i find the bills from Emily Thompson,general_inquiry,order_management,order_status
+ecomm_1b396137,"Hey, I accidentally added two Cosco Footballs to my cart. Can you remove one for me?",billing,cart_checkout,cart_management
+ecomm_b8bef13c,could ya help me add a fuckikng item to the cart,product_info,product_discovery,product_search
+ecomm_3aa5256a,Tell me about this product: Just get the right size and it's perfect,product_info,product_discovery,product_detail_qa
+ecomm_e624184e,The Organic India Tulsi Tea I received is completely crushed and the box is open. Can I get a replacement or a refund for this?,complaint,customer_support,complaint_handling
+ecomm_5c40d10b,"I purchased an item but I chose a wrong model, I have to change my order",billing,returns_exchanges,exchange_request
+ecomm_59f461e4,Tell me about this product: Love that the book also discussed the articles of faith,product_info,product_discovery,product_detail_qa
+ecomm_9516e810,"Are you serious with this garbage? I received my Nivia badminton racket (ORD-44377) and it's completely bent! How can you even ship something in this condition? I paid good money for a usable racket, not a piece of junk. Fix this immediately or I'm taking my business elsewhere.",complaint,customer_support,complaint_handling
+ecomm_349bf815,Tell me about this product: Can't go wrong with chocolate.,general_inquiry,order_management,reorder_assistance
+ecomm_aac7977f,"I ahve to modify my fucking online order before you send it, how do I do it?",billing,returns_exchanges,exchange_request
+ecomm_5cd2f7a0,Please connect me with a customer service representative.,complaint,customer_support,human_handoff
+ecomm_cc5bdf71,Tell me about this product: Good show,product_info,product_discovery,product_detail_qa
+ecomm_fd6b047f,i try to modify the shippig address,general_inquiry,customer_support,account_management
+ecomm_c766eaeb,Tell me about this product: Nerd out!,general_inquiry,order_management,reorder_assistance
+ecomm_c7bcaed6,Tell me about this product: Four Stars,product_info,product_discovery,product_detail_qa
+ecomm_ead31fce,"Tell me about: Bluetooth Earbuds Wireless Active Noise Canceling Headphones in-Ear Earphones with 4 Mics for Sports, Enhanced Deep Bass, 30Hrs Playtime, IPX8 Waterproof, Touch Control, USB-C Quick Charging Case",product_info,product_discovery,product_detail_qa
+ecomm_c1069d61,help me find my fucking invoices from Ashley Williams,general_inquiry,order_management,order_status
+ecomm_05e657c7,Tell me about this product: works,general_inquiry,order_management,reorder_assistance
+ecomm_3edd17b9,need to add items to the baset can uhelp me,product_info,product_discovery,product_search
+ecomm_a1b8bbe6,want assistance to change my delivery address,general_inquiry,customer_support,account_management
+ecomm_8e94ddf0,can ya show me in what cases can i ask for a reimbursement,billing,returns_exchanges,return_refund
+ecomm_f7c1156f,i purchased a fucking item but i chose a wrong model how do i update my fucking order,billing,returns_exchanges,exchange_request
+ecomm_9826943d,Tell me about: Personalized Served 24/7 Wood Tavern & Bar Sign,product_info,product_discovery,bundle_suggestions
+ecomm_1973f435,"I have to cancel an item, could I get some help?",billing,order_management,order_cancellation
+ecomm_0535b934,wanna lodge a consumer reclamation against ur company,complaint,customer_support,complaint_handling
+ecomm_9d93e020,"Tell me about this product: Cannot beat the price, do recommend",product_info,product_discovery,product_detail_qa
+ecomm_95c160e7,would it be possible to cancel an order,billing,order_management,order_cancellation
+ecomm_2762aae7,Tell me about this product: Tasty,general_inquiry,order_management,reorder_assistance
+ecomm_931f0661,I need more of the 2015 Dark Horse California Cabernet Sauvignon Red Wine 750mL I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_6b0cd0ad,could I check in which cases can I ask to be reimbursed?,billing,returns_exchanges,return_refund
+ecomm_139063f5,how do i find bill #12588,general_inquiry,order_management,order_status
+ecomm_cc71f591,"I am writing to express my dissatisfaction with a recent order, ORD-57628, for the WOW Skin Science Vitamin C Serum. Upon receiving the product, I noticed the serum had a noticeably different consistency and a peculiar, strong odor compared to previous purchases of the same item. I am concerned about the quality and authenticity of this particular bottle. I would appreciate it if you could investigate this matter and provide a resolution.",complaint,customer_support,complaint_handling
+ecomm_a68d998f,"Hey, I'm thinking about snagging a Nintendo Switch OLED. Can you tell me if it comes with any games pre-installed?",general_inquiry,general_info,faq_answering
+ecomm_50588076,I want to file a formal complaint about this Bosch GSB 13 RE Drill and get this sorted immediately.,complaint,customer_support,complaint_handling
+ecomm_60051e97,"Yes, it's ORD-62686. Maine Atomic Habits book order kiya tha, but iski binding kharab hai. I want to complain about this.",complaint,customer_support,complaint_handling
+ecomm_0bce54b4,Tell me about this product: great service,product_info,product_discovery,product_detail_qa
+ecomm_f98846b6,Tell me about this product: Oh YUM!,general_inquiry,order_management,reorder_assistance
+ecomm_a40e255e,I need help cancelling order ORD-63984612,billing,order_management,order_cancellation
+ecomm_4eba6c2b,Tell me about this product: Cool And Casual,product_info,product_discovery,similarity_search
+ecomm_f1d8f998,id like to know about ur fucking money bakc policy,general_inquiry,customer_support,faq_answering
+ecomm_b7e9a5af,"What kind of garbage service is this?! My order, ORD-99526, for ""The Psychology of Money"" is completely messed up. I ordered a *new* hardcover, and you sent me some beat-up, used paperback with stains on the cover! This is absolutely unacceptable, and I expect an immediate resolution to this utterly incompetent screw-up.",complaint,customer_support,complaint_handling
+ecomm_6588dad9,"Hey, my knife set (order ORD-93514) just arrived and there's a big scratch on the largest knife. Can I get a replacement or a refund for this?",complaint,customer_support,complaint_handling
+ecomm_e8f8e4f5,ened to cancel a fucking order where do i do it,billing,order_management,order_cancellation
+ecomm_fb33c3e8,i need help canceling purchase ORD-23895741,billing,order_management,order_cancellation
+ecomm_67b5b785,"ARE YOU KIDDING ME WITH THIS L'OREAL REVITALIFT NIGHT CREAM I JUST RECEIVED!? This isn't even the right product, and it feels like a total rip-off! I paid good money for an authentic item, not some cheap imitation, and my order ID is ORD-48801. I expect a full refund and an explanation for this absolute disaster, NOW!",complaint,customer_support,complaint_handling
+ecomm_9f20d2ba,"This is absolutely unacceptable! My Samsung Galaxy S24 (order ID: ORD-14576) arrived completely shattered, and I'm beyond furious. How can you even ship a damaged product like this? I demand an immediate replacement or a full refund, and I expect you to expedite the process this instant.",complaint,customer_support,complaint_handling
+ecomm_7afe2ed3,where do I take a quick look at my bill #12588?,general_inquiry,order_management,order_status
+ecomm_a9fdb9d1,"Hey, my Puma RS-X sneakers (order ORD-43154) arrived today but the sole is already coming unglued. What can I do about this?",complaint,customer_support,complaint_handling
+ecomm_ece8addd,"Are you kidding me with this Trixie dog leash? I ordered the ""Trixie"" brand specifically because I thought it would be quality, but this piece of junk broke within a week! My dog nearly got hit by a car because your shoddy product failed. Fix this immediately or I'm reporting you to every consumer protection agency out there. This is completely unacceptable, and I expect a full refund and a replacement ASAP for order ORD-62604!",complaint,customer_support,complaint_handling
+ecomm_36cbe1b2,"This is absolutely unacceptable! My Makita Angle Grinder (order ORD-61036) arrived yesterday and it's already sparking dangerously. Are you seriously selling faulty industrial equipment? I expect an immediate resolution and a working, safe replacement sent out TODAY.",complaint,customer_support,complaint_handling
+ecomm_43b04998,"Tell me about: Turkish Mosaic Table Lamp - 5""x13.5"" - MB2 - Royal Blue",product_info,product_discovery,bundle_suggestions
+ecomm_7385e5b4,I'm really upset with the Amazon Basics Knife Set I ordered (ORD-60484). One of the knives broke after only a few uses!,complaint,customer_support,complaint_handling
+ecomm_9a6de573,"I am writing to express my dissatisfaction with my recent purchase of Nescafe Classic 200g, order number ORD-22245. Upon opening the jar, I noticed a strong, unpleasant odor that is uncharacteristic of the product, and the coffee itself appears unusually clumpy. This is highly unusual for Nescafe products, and I am concerned about the quality and freshness of this particular item. I would appreciate it if you could investigate this matter and advise me on the appropriate course",complaint,customer_support,complaint_handling
+ecomm_38700b44,"Good morning. I am considering purchasing the Nescafe Classic 200g coffee. Could you please provide some information regarding its typical shelf life after opening the jar? Additionally, I would be grateful if you could clarify if there are any specific storage recommendations after the product has been opened to maintain its freshness and quality. Thank you for your assistance.",general_inquiry,general_info,faq_answering
+ecomm_8ac45ca9,"Dear Support Team,
+
+I am writing to inquire about a discrepancy with my recent order, ORD-70814, for a Daikin 1.5T 5-Star AC. My credit card statement shows a double charge for this purchase, yet I only received one order confirmation and one unit. Could you please investigate this matter and clarify why two charges were applied? I would appreciate it if the additional charge could be reversed promptly.",billing,customer_support,payment_issues
+ecomm_f6bb6f3d,would it be possible to cancel aj online order after it has been placed?,billing,order_management,order_cancellation
+ecomm_0e753ded,Show me something similar to: Topshop long line quilted liner coat in black,product_info,product_discovery,similarity_search
+ecomm_2fe008be,Tell me about this product: Great Brace At An Amazing Price,general_inquiry,order_management,reorder_assistance
+ecomm_1cc7e67e,"Hey, I got my Harry Potter box set today (ORD-60942) and a couple of the books have bent corners and some ripped pages. This is pretty disappointing, I was hoping they'd be in perfect condition.",complaint,customer_support,complaint_handling
+ecomm_3d068196,id like to pay how to  do it,billing,customer_support,payment_issues
+ecomm_fc7a011b,"Hey, my Philips Air Purifier AC1215 (order ORD-23732) just completely stopped working after only a month. This is pretty frustrating, can someone help me out?",complaint,customer_support,complaint_handling
+ecomm_4c022340,"I purchased a fucking prpduct but I don't want it, I want to cancel the fucking order",billing,order_management,order_cancellation
+ecomm_5f9a77db,"I bought a fucking item but I don't want it, how to cancel the order?",billing,order_management,order_cancellation
+ecomm_0c53ef99,"I need more of the iPrimio 100% Natural Wool Eco-Friendly Cat & Kitten Cave Bed - Cozy House Indoor Bed for Cats & Kittens - Pet Felt Cat Cave, Cushion, Cove, Nest, Hideout, Hideaway, Tent, Tunnel Beds (Furry Pink) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_ccf67e5b,I do not know how to cancel purchase ORD-46060512,billing,order_management,order_cancellation
+ecomm_b6ea3470,"Hey there, my Dewalt 18V screwdriver just stopped charging after only a month! My order ID was ORD-79547. This is ridiculous, can you help me out?",complaint,customer_support,complaint_handling
+ecomm_d2e5118c,Tell me about this product: Five Stars,product_info,product_discovery,product_detail_qa
+ecomm_1a1965e3,i bought a product but i chose a wrong color is it possible tochange my fucking online order,billing,returns_exchanges,exchange_request
+ecomm_20621166,wanna know about ur fucking refund process give me some information,general_inquiry,customer_support,faq_answering
+ecomm_ff28ae52,Tell me about this product: Ordered in winter - happy with this product,general_inquiry,order_management,reorder_assistance
+ecomm_51040848,can you help me check your goddamn reimbursement policy?,billing,returns_exchanges,return_refund
+ecomm_0388a9af,"Hey, I just got my Anker PowerCore 20000 (order ORD-20952) and it's not charging at all. What's up with that?",complaint,customer_support,complaint_handling
+ecomm_7d3cd212,Tell me about this product: grocery gift for a friend,general_inquiry,order_management,reorder_assistance
+ecomm_6d87a78f,Tell me about this product: Electric & Washes beautifully!,product_info,product_discovery,bundle_suggestions
+ecomm_42b63746,"I bought a product but I don't want it, would it be possible to cancel the fucking order ?",billing,order_management,order_cancellation
+ecomm_e4488113,I'm trying to check how long reimbursements take,billing,returns_exchanges,return_refund
+ecomm_d7fbc325,"I bought an item but I chose a wrong size, I have to modify my fucking online order",billing,returns_exchanges,exchange_request
+ecomm_c954f2dc,I'd like to make transfers where could  i do it,billing,customer_support,payment_issues
+ecomm_0efeb49d,Tell me about this product: Fits and works properly. Made in China.,product_info,product_discovery,product_detail_qa
+ecomm_451e31b9,"I need to reorder the Trixie Dog Leash, but your stupid website isn't letting me. This is beyond frustrating! Fix this garbage system so I can get what I need without wanting to smash my computer. What the hell is going on?",general_inquiry,order_management,reorder_assistance
+ecomm_51e603fa,could i cancel a fucking order after it has been placed,billing,order_management,order_cancellation
+ecomm_5ab76d55,"What is going on with my order ORD-46471?! I ordered this Corsair K70 RGB keyboard days ago and it's still shown as ""processing."" This is absolutely unacceptable for a company like Corsair. I demand an immediate update on my shipment or I'm canceling the order and taking my business elsewhere.",complaint,customer_support,complaint_handling
+ecomm_25b6413c,Tell me about this product: Very Good Replacement Value,product_info,product_discovery,product_detail_qa
+ecomm_c3ee3b5f,can you show me in what cases can I ask to be refunded?,billing,returns_exchanges,return_refund
+ecomm_15daa31e,"I purchased a fucking prduct but I chose a wrong size, how do I change my fucking order?",billing,returns_exchanges,exchange_request
+ecomm_3d79936d,Tell me about this product: Great way to combine both your alarm and your white noise machine!,general_inquiry,order_management,reorder_assistance
+ecomm_b490667c,Tell me about: SIMPSON Racing 23022BK Black SFI Approved Neck Collar,product_info,product_discovery,product_detail_qa
+ecomm_9a9df955,I'm rtying to cancel order ORD-89012683,billing,order_management,order_cancellation
+ecomm_80938075,Tell me about this product: They are a good value and quality,product_info,product_discovery,bundle_suggestions
+ecomm_9630ade9,Tell me about this product: replacement for much older feeder,product_info,product_discovery,bundle_suggestions
+ecomm_d9cce11e,"I wish to cancel my recent order for Organic India Tulsi Tea, placed under order ID ORD-12026. Unfortunately, I made an error in the quantity and no longer require this purchase. Could you please confirm the cancellation and advise on any further steps?",billing,order_management,order_cancellation
+ecomm_5a1e57dc,wanna make a fucking transfer could ya help me,billing,customer_support,payment_issues
+ecomm_9a120e8d,"I want to add items to the cart, how to do it?",product_info,product_discovery,product_search
+ecomm_753248bc,I am experiencing an issue with a recent payment for order ORD-62850. Could you please investigate the status of this transaction?,billing,customer_support,payment_issues
+ecomm_c4e6a526,This is absolutely ridiculous! Where is my refund for order ORD-34713? That Harry Potter box set arrived completely damaged and I'm beyond fed up with this company!,billing,returns_exchanges,return_refund
+ecomm_07b839c7,I want to file a formal complaint about this defective Black+Decker Hedge Trimmer and I expect a full refund or a replacement immediately!,complaint,customer_support,complaint_handling
+ecomm_e1aaccad,Tell me about this product: Easy to Install,product_info,product_discovery,product_detail_qa
+ecomm_62b8c001,I'd like to change my online order before usend it i need help,billing,returns_exchanges,exchange_request
+ecomm_43f5930e,where do i  make fucking payments,billing,customer_support,payment_issues
+ecomm_40098ca1,"Hey, I wanted to complain about the L'Oreal Revitalift Night Cream I received in order ORD-62579. It smells really off, almost like it's expired.",complaint,customer_support,complaint_handling
+ecomm_94127d5b,Tell me about this product: Fun Hamster Space!,general_inquiry,order_management,reorder_assistance
+ecomm_fcdfcb49,"Hey, I got my 3M N95 masks (order ORD-37803) and the box was totally crushed. Can I get a replacement or something?",complaint,customer_support,complaint_handling
+ecomm_0dae85b9,"I would like to make a bloody complaint, could you help me?",complaint,customer_support,complaint_handling
+ecomm_a0c0ced9,Tell me about this product: Great gummies to help build tiny immune systems!,general_inquiry,order_management,reorder_assistance
+ecomm_7285b280,Tell me about this product: Good gift,product_info,product_discovery,product_detail_qa
+ecomm_fa28b08c,"I am absolutely furious about the iPhone 15 I received from your store, order ID ORD-17716. This device is clearly a refurbished unit, not new as advertised, and it's already showing significant battery drain and a flickering screen. This is completely unacceptable for a premium-priced product, and I demand an immediate resolution to this deceptive practice. I want a brand new, fully functional iPhone 15 shipped to me NOW, along with a free return label for this",complaint,customer_support,complaint_handling
+ecomm_8fbf0ed8,Tell me about this product: Colorful and fun for night time!,product_info,product_discovery,bundle_suggestions
+ecomm_82b87f02,Tell me about this product: Every home should have these around the holidays!,general_inquiry,order_management,reorder_assistance
+ecomm_7a391613,Tell me about this product: Cute,product_info,product_discovery,product_detail_qa
+ecomm_d7adfe0e,I would like to speak with a human representative regarding this matter.,complaint,customer_support,human_handoff
+ecomm_253a7433,"I'd like to know more about your money back guarantee , find some information",general_inquiry,customer_support,faq_answering
+ecomm_c2ec0fc2,I need help to see your refund policy,billing,returns_exchanges,return_refund
+ecomm_3e6a3fe9,"This is absolutely unacceptable! I ordered Apple AirPods Pro, order ID ORD-89619, and they've completely stopped working after only a month! I expect a premium product from Apple, not this garbage. Fix this immediately or I'm taking my business elsewhere and demanding a full refund.",complaint,customer_support,complaint_handling
+ecomm_b97cec96,"Knives arrived damaged, ORD-95503",complaint,customer_support,complaint_handling
+ecomm_4b56a2c5,Tell me about this product: and sure to give anyone hours of enjoyment assembling the replicas,product_info,product_discovery,product_detail_qa
+ecomm_8af76ad6,"Hey, is the Elgato Stream Deck MK2 in stock? Really want to grab one soon!",product_info,product_discovery,stock_availability
+ecomm_e0d1cb3d,Tell me about this product: Good not Great.,product_info,product_discovery,product_detail_qa
+ecomm_1901c0da,"I need more of the Temptations Kitten Treats, Chicken & Dairy, Crunchy and Soft Treat, 3 oz. (Pack of 12) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_cfcdd309,I want help to make a fucking payment,billing,customer_support,payment_issues
+ecomm_c2faa917,"I am writing to express my severe disappointment regarding my recent order, ORD-68171. The Xbox Series X console I received arrived with significant cosmetic damage to the casing and appears to be experiencing graphical glitches during gameplay. This is entirely unacceptable for a brand new, premium-priced console. I kindly request immediate assistance in resolving this issue, either through a replacement unit or a full refund, as the product is not fit for purpose.",complaint,customer_support,complaint_handling
+ecomm_a2f82b2d,"I am absolutely LIVID with the L'Oreal Revitalift Night Cream I received in order ORD-72371! This is NOT the product I ordered. The packaging is damaged, and the cream itself looks like it's been tampered with. What kind of garbage are you sending out to paying customers? I demand an immediate resolution to this outrageous mistake.",complaint,customer_support,complaint_handling
+ecomm_fb772849,can I make a payment?,billing,customer_support,payment_issues
+ecomm_838d2bac,"This is absolutely unacceptable! I ordered an LG 8kg Front Load Washer (Order ID: ORD-46343) and it's been a complete disaster from day one. I've had nothing but problems with this shoddy appliance, and your company's customer service has been a joke. I demand a resolution immediately; I'm not putting up with this garbage any longer.",complaint,customer_support,complaint_handling
+ecomm_138523e3,"I'm interested in purchasing the Elgato Stream Deck MK2, but I have a few questions before I commit to the purchase. Could you please clarify if this model includes a detachable USB-C cable for easier portability and if it offers compatibility with both macOS and Windows operating systems without requiring additional drivers? Furthermore, I'd like to know if there's a recommended setup guide or resource available for integrating it with popular streaming software like OBS Studio or Twitch Studio.",general_inquiry,general_info,faq_answering
+ecomm_7f1f5d05,"I need to see the availability of items in store, where to do it?",product_info,product_discovery,stock_availability
+ecomm_91232ba8,assistance checking your reimbursement policy,billing,returns_exchanges,return_refund
+ecomm_02b2d799,Talk to a human!,complaint,customer_support,human_handoff
+ecomm_04a4eecf,"This is absolutely unacceptable! My Quaker Oats 2kg order, ORD-16957, arrived completely damaged and open. How dare you send me a product in such a disgraceful condition? I expect a full refund and a replacement immediately, this is an utter joke!",complaint,customer_support,complaint_handling
+ecomm_08dd11bd,"Hey, I just got my 3M N95 masks (Order ID: ORD-46801) and the box is totally crushed. This isn't cool for something I need for safety.",complaint,customer_support,complaint_handling
+ecomm_1a856612,help me to file a claim,complaint,customer_support,complaint_handling
+ecomm_d8a09da0,"Hey, my PS5 from order ORD-22556 just arrived but the box is pretty damaged. What can I do about this?",complaint,customer_support,complaint_handling
+ecomm_b90cc2b4,cancel purchase ORD-69166889,billing,order_management,order_cancellation
+ecomm_f5501818,"Tell me about: Premier Custom Fit 1-piece Cargo Area Carpet Floor Mat for Volvo XC60 (Premium Nylon, Beige)",product_info,product_discovery,product_detail_qa
+ecomm_e5c6ad47,"Hey, so how long does the battery last on the Dyson V12?",general_inquiry,general_info,faq_answering
+ecomm_9fb3cc94,Tell me about this product: Lots of uses,general_inquiry,order_management,reorder_assistance
+ecomm_4c99c758,question about canceling a bloody purchase,billing,order_management,order_cancellation
+ecomm_6509ff9f,"Tell me about this product: Great supplement, not crazy about the chalky taste",general_inquiry,order_management,reorder_assistance
+ecomm_7d7e4575,Tell me about this product: Awesome,general_inquiry,order_management,reorder_assistance
+ecomm_00c11366,"Tell me about this product: Even though this product is advertised for birds, I ...",general_inquiry,order_management,reorder_assistance
+ecomm_e6df628b,Tell me about this product: Great start to the morning for busy individuals.,general_inquiry,order_management,reorder_assistance
+ecomm_aa2dca63,"Tell me about this product: Cute, heavy toy..solid wood.",product_info,product_discovery,product_detail_qa
+ecomm_53b014bb,"This is absolutely ridiculous! Your Bajaj Geyser, order number ORD-73059, is a complete piece of junk. It's barely been a month and now it's leaking profusely, making a huge mess in my bathroom. I demand an immediate resolution to this shoddy product and your terrible service. Fix this NOW!",complaint,customer_support,complaint_handling
+ecomm_42cbea9e,Tell me about this product: These Inserts Are The Best!,general_inquiry,order_management,reorder_assistance
+ecomm_574e960e,"The camera I received is totally broken, like it won't even turn on or anything, can I get a replacement or a refund?",complaint,customer_support,complaint_handling
+ecomm_b6c55451,"Tell me about: Lplpol Flood Zone Vintage Rusty Metal Sign, 12x12 Inch Diamond Rhombus Aluminum Decorative Sign, SDS lbovflm65wrm",product_info,product_discovery,bundle_suggestions
+ecomm_a3ecf57c,i dont know what i have to do to look for the bill #37777,general_inquiry,order_management,order_status
+ecomm_01b332c7,I'd lke to cancel a fucking online order where could i do it,billing,order_management,order_cancellation
+ecomm_7746461e,I don't know what to do to lodge a complaint,complaint,customer_support,complaint_handling
+ecomm_16cc4020,"The Tata AIA Treadmill T300 I received is damaged, and I demand a full refund or a replacement immediately. This is unacceptable!",complaint,customer_support,complaint_handling
+ecomm_5763f210,Tell me about this product: Fun but not great.,general_inquiry,order_management,reorder_assistance
+ecomm_e52ff6da,"I'm encountering difficulty locating the correct edition of ""Clean Code"" by Robert C. Martin on your website. I specifically need the 2008 paperback edition. The search results consistently display other versions, and I'm unable to filter effectively. Could you please connect me with a human representative who can assist me directly with this search?",complaint,customer_support,human_handoff
+ecomm_e330dad8,Tell me about this product: Yummy,product_info,product_discovery,product_detail_qa
+ecomm_6c4488c6,Tell me about this product: Absolutely my favorite!,general_inquiry,order_management,reorder_assistance
+ecomm_fd845acf,"I want to cancel an order, I need help",billing,order_management,order_cancellation
+ecomm_b205adcc,"I purchased an item but I chose a wrong size, how to change my online order?",billing,returns_exchanges,exchange_request
+ecomm_ff39e65b,could i see in what cases can i request refundcs,billing,returns_exchanges,return_refund
+ecomm_76c60b47,Can you find me the Stanley 94-248 Tool Kit?,product_info,product_discovery,product_search
+ecomm_d616fe75,"I want to check how long refunds take, I need assistance",billing,returns_exchanges,return_refund
+ecomm_6c429ded,Tell me about this product: Very surprised with quality & doggie appreciation,general_inquiry,order_management,reorder_assistance
+ecomm_326ad074,help me see my bill from David Jackson,general_inquiry,order_management,order_status
+ecomm_e0dd8cef,"Hey, I was trying to check my order for the Amazon Basics Knife Set, but I think I might have typed my email wrong when I ordered. Can you help me find it?",general_inquiry,account,account_management
+ecomm_d4982fd6,"I am writing to express my dissatisfaction with a recent purchase. My order, ORD-48829, for an Apple iPhone 15 arrived yesterday, and upon unboxing, I discovered a significant scratch on the screen. This is particularly concerning as the item was advertised as new and sealed. I would appreciate it if you could investigate this matter and advise on the appropriate steps for a resolution, such as a replacement or repair.",complaint,customer_support,complaint_handling
+ecomm_8bd79bfd,Book problem. ORD-86546,complaint,customer_support,complaint_handling
+ecomm_cc0a64fc,Scratching post broken!,complaint,customer_support,complaint_handling
+ecomm_73662459,Tell me about this product: Four Stars,product_info,product_discovery,product_detail_qa
+ecomm_eb42ade8,"I demand to know where my goddamn shoes are! ORD-72952 was supposed to be delivered days ago and I still haven't received anything. This is completely unacceptable, your delivery service is a joke! I want to speak to a manager right now and get this sorted out, or I'm canceling my order and taking my business elsewhere.",complaint,customer_support,complaint_handling
+ecomm_941442c4,Show me something similar to: ASOS 4505 performance gilet in brown,product_info,product_discovery,similarity_search
+ecomm_182a26f0,need to change order ORD-18078424,billing,returns_exchanges,exchange_request
+ecomm_dd844c7b,i need help seeing the availability of items in store,product_info,product_discovery,stock_availability
+ecomm_4d8895e2,i bought a fucking product but i chose a wrong color how do i update my fucking online order,billing,returns_exchanges,exchange_request
+ecomm_c8fcd43d,need to update my order before usend it how to do it,billing,returns_exchanges,exchange_request
+ecomm_2c7395f9,is it possible to make fucking payments?,billing,customer_support,payment_issues
+ecomm_651a2f54,Tell me about this product: Five Stars,general_inquiry,order_management,reorder_assistance
+ecomm_818bdec9,"Are you kidding me with this? I just received my Fluke 117 Multimeter, order ORD-90674, and it's DEAD ON ARRIVAL! I paid good money for a reliable instrument, not a useless brick. This is completely unacceptable, and I expect an immediate resolution to this absolute joke of a situation.",complaint,customer_support,complaint_handling
+ecomm_c3c20a2d,Tell me about this product: Nice Ukulele,product_info,product_discovery,product_detail_qa
+ecomm_be1dccc7,assistance modifying the address,general_inquiry,customer_support,account_management
+ecomm_7700adf4,Tell me about this product: Good value,product_info,product_discovery,bundle_suggestions
+ecomm_e098c9fb,"This is absolutely unacceptable! I received my Stanley 94-248 Tool Kit, order ORD-24124, and it's missing crucial pieces. How can you even ship a product like this? I expect a full, complete kit immediately, or I'm taking my business elsewhere and leaving a scathing review. Fix this mess NOW!",complaint,customer_support,complaint_handling
+ecomm_877fed8d,want assistance to take a quick look at the invoice #85632,general_inquiry,order_management,order_status
+ecomm_082ed1f0,"Hey there! I'm looking for a football. Specifically, I'm interested in the ones made by Cosco. Do you have any Cosco footballs in stock right now? I'm hoping to get one for my son's birthday next week.",product_info,product_discovery,product_search
+ecomm_65a2c6a4,"Are you kidding me with this? My order, ORD-90182, for Whiskas Tuna Cat Food just arrived, and it's completely destroyed! The bag is torn open, and there's cat food spilled everywhere in the box. This is absolutely unacceptable; I expect a full refund or a replacement sent out immediately.",complaint,customer_support,complaint_handling
+ecomm_29e7cf54,Tell me about this product: Good,product_info,product_discovery,product_detail_qa
+ecomm_cdce9be2,I require further support regarding this matter and would like to speak with a customer service representative.,complaint,customer_support,human_handoff
+ecomm_e591a0f0,Tell me about this product: Great CD,product_info,product_discovery,product_detail_qa
+ecomm_b02b928a,"Hey, I saw the Minimalist 2% Salicylic Acid Serum. Can I use it everyday, or is that too much?",general_inquiry,general_info,faq_answering
+ecomm_09410e82,assistance to see  ur reimbursement policy,billing,returns_exchanges,return_refund
+ecomm_28c66c40,support correcting my delivery address,general_inquiry,customer_support,account_management
+ecomm_b23938f5,"I need to update my order before you send it, could I get some helpo?",billing,returns_exchanges,exchange_request
+ecomm_ff8afb70,I would prefer to speak with a customer service representative regarding this matter.,complaint,customer_support,human_handoff
+ecomm_68a851c6,"This is utterly unacceptable! I received my Woodland Leather Boots, order ORD-60222, and they are clearly defective. The stitching is coming undone on the left boot after only two wears, and the leather on the right boot looks scuffed and worn already. I paid good money for these and I expect quality, not this cheap garbage. What are you going to do to fix this mess immediately?",complaint,customer_support,complaint_handling
+ecomm_bffbcd45,Tell me about this product: Decent products but over-priced and over-packaged,product_info,product_discovery,product_detail_qa
+ecomm_55e00425,"I purchased a fucking ityem but I do not want it, I need to cancel the fucking order",billing,order_management,order_cancellation
+ecomm_c9cd627b,Tell me about this product: Outstanding collection of Israeli and classic baking recipes!,product_info,product_discovery,product_detail_qa
+ecomm_0b340012,can you helpme canceling an item?,billing,order_management,order_cancellation
+ecomm_76e152b0,"Hey, I just got my Gardena Watering Can (ORD-94039) and the handle is totally wobbly. Is this normal or did I get a faulty one?",complaint,customer_support,complaint_handling
+ecomm_582e53d8,"Given the circumstances, I would prefer to speak with a customer service representative to discuss this matter in detail.",complaint,customer_support,human_handoff
+ecomm_323b02a1,I would like to speak with a customer service representative regarding this matter.,complaint,customer_support,human_handoff
+ecomm_ed6ddcc7,"I need more of the Oskri Fig Bar, 1.9-Ounce (Pack of 20) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_368e5820,Tell me about this product: Like this,general_inquiry,order_management,reorder_assistance
+ecomm_39dbf35d,"I need more of the Yehuda Fiber Enriched Gluten Free Matzo Squares , 10.5oz (3 Pack) Imported from Israel, Kosher for Passover I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_f349bba0,"Tell me about this product: Smart, strong characters.",product_info,product_discovery,product_detail_qa
+ecomm_7085e716,"Tell me about this product: Lower priced umbrella holder, works great",product_info,product_discovery,bundle_suggestions
+ecomm_c8c6b7c8,Tell me about this product: Great every day wear insoles!,general_inquiry,order_management,reorder_assistance
+ecomm_3e310e40,what do I need to do to make a customer reclamation?,complaint,customer_support,complaint_handling
+ecomm_81e887d6,I need more of the Sandy Candy Sand Art & Candy Bead Stringing Necklace Kit I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_8a41b8da,"Hey, my Redmi Note 13 Pro arrived today (ORD-62797) but the charger is missing from the box. What can I do about this?",complaint,customer_support,complaint_handling
+ecomm_58019c90,Tell me about this product: I needed this,product_info,product_discovery,similarity_search
+ecomm_a0759c13,how can i make a customer complaint against ur organization,complaint,customer_support,complaint_handling
+ecomm_61a224f7,"Aria, please connect me with a customer service representative to discuss this further.",complaint,customer_support,human_handoff
+ecomm_30cb168b,Tell me about this product: Nice Quality,product_info,product_discovery,similarity_search
+ecomm_9b7c488f,Tell me about this product: It Might Be Helping,general_inquiry,order_management,reorder_assistance
+ecomm_ac622cc6,Tell me about this product: Perfect size!,product_info,product_discovery,similarity_search
+ecomm_6afcfef5,Tell me about this product: Fine for a single person's clothing - might not last long,product_info,product_discovery,product_detail_qa
+ecomm_f45bab4b,Tell me about this product: While pecans,general_inquiry,order_management,reorder_assistance
+ecomm_e010f427,Tell me about this product: Love this Box,general_inquiry,order_management,reorder_assistance
+ecomm_4cb066d5,i have to see ur refund proess,general_inquiry,customer_support,faq_answering
+ecomm_ad4d43f4,Tell me about: Sewline Fabric Pencil Lead Refill .09mm Pkg of 6,product_info,product_discovery,bundle_suggestions
+ecomm_5179a451,"Tell me about this product: Great liner for use in your kitchen, colorful, practical and protects",general_inquiry,order_management,reorder_assistance
+ecomm_9c8d2411,"I have to modify my order before you send it, how to do it?",billing,returns_exchanges,exchange_request
+ecomm_8d391fcb,"Hey, my Nescafe Classic 200g (order ORD-18593) arrived damaged. The seal is broken and coffee grounds are everywhere in the box.",complaint,customer_support,complaint_handling
+ecomm_98e870bf,"Tell me about this product: Toilet paper is good quality, however you can do better elsewhere",general_inquiry,order_management,reorder_assistance
+ecomm_c4164c79,Tell me about: Wood Bar Bracket,product_info,product_discovery,bundle_suggestions
+ecomm_7c06d5b2,Tell me about this product: very nice smell,product_info,product_discovery,product_detail_qa
+ecomm_7ec460ec,Show me something similar to: ASOS DESIGN printed faux leather bomber jacket in lilac,product_info,product_discovery,similarity_search
+ecomm_898e21cc,Tell me about this product: High quaility,product_info,product_discovery,bundle_suggestions
+ecomm_f02cf99c,The book arrived damaged! I demand a full refund immediately!,complaint,customer_support,complaint_handling
+ecomm_3f40ab7d,i want support trying to change the address,general_inquiry,customer_support,account_management
+ecomm_417bcc5e,assistance to file a reclamation,complaint,customer_support,complaint_handling
+ecomm_d3ec0076,"The shoes arrived, but the sole is already coming unglued after only a few wears. This isn't right for brand new sneakers.",complaint,customer_support,complaint_handling
+ecomm_148e0fea,"I am absolutely fuming right now! I received my Forest Essentials Face Wash (Order ID: ORD-79712) and it's practically empty! There's barely any product in there, it's completely unacceptable. What kind of quality control do you even have? I expect a full refund or a replacement immediately. This is ridiculous!",complaint,customer_support,complaint_handling
+ecomm_c14ee4fe,"I need more of the Salveo Hot & Spicy Fries, 1 Ounce, (Pack of 90) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_9c6929bf,The damn thing isn't heating properly. I want to file a formal complaint and get this resolved immediately. This is unacceptable quality for a new product!,complaint,customer_support,complaint_handling
+ecomm_b32b112e,assistance with cancelling purchase ORD-28570788,billing,order_management,order_cancellation
+ecomm_6a2bb7ef,assistance to check ur money back guarantee,billing,returns_exchanges,return_refund
+ecomm_b88ffa94,Tell me about this product: Feeling really good right now,general_inquiry,order_management,reorder_assistance
+ecomm_d215024b,"Given the circumstances, I would prefer to speak with a human representative regarding this issue to explore a resolution.",complaint,customer_support,human_handoff
+ecomm_1eab126f,"Tell me about: Office Depot White Inkjet/Laser Return Address Labels, 2/3in. x 1 3/4in., Pack Of 1,500, 505-O004-0015",product_info,product_discovery,bundle_suggestions
+ecomm_32c84a12,Tell me about this product: Good quality,product_info,product_discovery,bundle_suggestions
+ecomm_3a76331c,"Hey, my Cello Garden Planter Set (ORD-17402) arrived yesterday and one of the small planters is totally cracked. What can we do about this?",complaint,customer_support,complaint_handling
+ecomm_f72b100d,what do I need to do to find my invoice #00108?,general_inquiry,order_management,order_status
+ecomm_1500f095,Tell me about this product: Hats off to Fern Michaels for all her great accomplishments❗,product_info,product_discovery,product_detail_qa
+ecomm_864c064e,I can't edit order ORD-93087492,billing,returns_exchanges,exchange_request
+ecomm_5d8f2dd0,Tell me about this product: Great cleaner which works in all households!,general_inquiry,order_management,reorder_assistance
+ecomm_4ef1ffc4,"I need more of the SOFEON Dog Pajamas Jumpsuit for Medium Large Dogs,Lightweight Full Belly Dog Pjs Clothes Apparel Onesies (30, Navy Blue) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_e0994346,"What the hell is going on with my order ORD-74145?! I ordered 3M N95 Respirator Masks over a week ago, and they're still not here. This is completely unacceptable! I needed these for an urgent job, and now my entire schedule is messed up because of your incompetence. Get me a real person on the line NOW, this automated crap isn't helping!",complaint,customer_support,complaint_handling
+ecomm_837846a2,Tell me about this product: Love this,product_info,product_discovery,product_detail_qa
+ecomm_09b55e9c,i need assistance cancelling purchase ORD-53188673,billing,order_management,order_cancellation
+ecomm_9f2adf1f,Tell me about: Bitta Kidda Lovie: The Wearable Portable Baby Lovey Security Blanket for Daytime Soothing - Kitten,product_info,product_discovery,product_detail_qa
+ecomm_9c89b9f4,can you help me to cancel purchase ORD-55406486?,billing,order_management,order_cancellation
+ecomm_63419df8,Tell me about this product: Too Big for Now,general_inquiry,order_management,reorder_assistance
+ecomm_a0970641,edit ordr ORD-41080809,billing,returns_exchanges,exchange_request
+ecomm_87935799,"Hey, I got my Gardena watering can (ORD-82526) today but it's cracked! What can be done about this?",complaint,customer_support,complaint_handling
+ecomm_51e21c98,Speak to a human!,complaint,customer_support,human_handoff
+ecomm_1c3ea1cf,"Tell me about: Zxyculture Upgrade Bed Rail for Toddlers, 59"" Extra Long Toddler Bed Rails, Height Adjustable Baby Bed Rail Guard, Bed Rails for Queen King Full Twin Mattress, with Child Safety Lock, (1 Side Grey)",product_info,product_discovery,product_detail_qa
+ecomm_86f336fa,help lodging a customer complaint,complaint,customer_support,complaint_handling
+ecomm_4dac32ca,Remove Fluke 117.,billing,cart_checkout,cart_management
+ecomm_89ab5e5e,edit order ORD-73398693,billing,returns_exchanges,exchange_request
+ecomm_dc1a5228,I need assistanc with adding an item to order ORD-84904794,billing,returns_exchanges,exchange_request
+ecomm_874ddba1,"I am writing to express my disappointment regarding a recent purchase, Cosco Football, placed under order ID ORD-35944. Upon receiving the item, I observed that the football appears to be defective. The stitching around one of the panels is already unraveling, and it does not hold air properly, deflating significantly after only a few hours. I would appreciate it if you could advise on the procedure for a replacement or a full refund for this faulty product.",complaint,customer_support,complaint_handling
+ecomm_be1f6b4f,"Yeah, those shoes felt super uncomfortable after just a couple of wears, like the cushioning is already flat or something, which is a bummer because I expected more for the price.",complaint,customer_support,complaint_handling
+ecomm_ea3d0684,need to confirm the availability of a product in store how could i do it,product_info,product_discovery,stock_availability
+ecomm_9d41fce1,Tell me about this product: Soooo good,general_inquiry,order_management,reorder_assistance
+ecomm_c6e79060,"ARE YOU KIDDING ME?! My dog has been sick ever since eating the Royal Canin Adult Dog Food I ordered (ORD-45150)! This is absolutely unacceptable for a ""premium"" brand. You guys are selling defective products and my poor dog is paying the price! I demand to know what you're going to do about this immediately.",complaint,customer_support,complaint_handling
+ecomm_5ab13715,"Hey, I need to cancel my order for the Lakme 9to5 Lipstick. My order ID is ORD-28605. Thanks!",billing,order_management,order_cancellation
+ecomm_5b440d9c,i need help canceling order ORD-93947138,billing,order_management,order_cancellation
+ecomm_2de16968,"Where the hell is my Nintendo Switch OLED, order ORD-22518?! Your shipping estimate was a complete joke, and now I'm left hanging with no console and no answers. This is absolutely unacceptable for a company of your supposed caliber. Fix this immediately or I'm canceling the order and taking my business elsewhere!",complaint,customer_support,complaint_handling
+ecomm_752c3fb0,Tell me about this product: Good for cubes furniture of varying widths,product_info,product_discovery,bundle_suggestions
+ecomm_46bebf78,Tell me about this product: The Beach Boys are perfect for the Love Song Album cliche,product_info,product_discovery,product_detail_qa
+ecomm_aea26126,"Hey, my Fluke 117 multimeter from order ORD-59948 just stopped working after a week. What do I do now?",complaint,customer_support,complaint_handling
+ecomm_52d11a1e,check in what cases can I request to be reimbursed,billing,returns_exchanges,return_refund
+ecomm_06f7fad1,Tell me about this product: These are perfect,product_info,product_discovery,bundle_suggestions
+ecomm_c157b622,Tell me about this product: Good silver hoops,product_info,product_discovery,similarity_search
+ecomm_de94e181,"Are you seriously telling me this is acceptable?! I just received my Aashirvaad Multigrain Atta, order ORD-73513, and it's completely ripped open and spilling everywhere! This is absolutely infuriating – what kind of quality control are you even running? I expect a full refund and a replacement for this worthless delivery immediately.",complaint,customer_support,complaint_handling
+ecomm_a2946563,"I would like to inquire about managing my account settings, specifically regarding a recent purchase of the IFB 25L Convection Microwave. Could you please guide me through the appropriate options?",general_inquiry,account,account_management
+ecomm_1d754b4a,I need more of the Goya Sazon Con Culantro y Achiote 6.33oz Jumbo Pack-( 2 PACK SUPER SAVER ) Low Sodium Seasoning I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_24b130f5,Tell me about this product: Great Additional Controller!,product_info,product_discovery,product_detail_qa
+ecomm_fb0b4221,"I purchased a fucking product but I chose a wrong color, I would like to change my online order",billing,returns_exchanges,exchange_request
+ecomm_223172c7,Tell me about this product: Fantastic cloths!,general_inquiry,order_management,reorder_assistance
+ecomm_2b98aeed,Tell me about this product: ... some of the pros and cons of what's it like living with a family member with Alzheimer's,product_info,product_discovery,product_detail_qa
+ecomm_6f9103e0,I have to see in which cases can I request my money back,billing,returns_exchanges,return_refund
+ecomm_a98f3399,"It's been more than a moment! This stove is defective, and I expect you to resolve this immediately. What's your plan to fix this colossal screw-up?",complaint,customer_support,complaint_handling
+ecomm_79bcac63,Tell me about: Hamilton Beach 12 Cup Programmable Front Access Coffee Maker | 46301,product_info,product_discovery,bundle_suggestions
+ecomm_4255944c,"Hey, I just got my multigrain atta (ORD-84120) and it looks like the packaging is ripped. Can you help me out?",complaint,customer_support,complaint_handling
+ecomm_b62adc85,"I am writing to express my dissatisfaction with a recent order, ORD-98238, for Quaker Oats 2kg. Upon opening the package, I discovered the oats were infested with weevils, rendering the product completely unusable. This is a significant concern regarding the quality control of your products, as I expected a fresh and uncontaminated item. I would appreciate it if you could investigate this matter thoroughly and offer a suitable resolution.",complaint,customer_support,complaint_handling
+ecomm_0222fee7,"I need to see your money back guarantee, how do I do it?",billing,returns_exchanges,return_refund
+ecomm_67916f89,need to see my damn bill from Sarah Jones how to do it,general_inquiry,order_management,order_status
+ecomm_23f20abb,"Hey there, I just got my Fabindia kurta set (Order ID: ORD-51996) and the stitching on the sleeves is already unraveling. What can I do about this?",complaint,customer_support,complaint_handling
+ecomm_73326f46,"Where the hell is my Samsung TV?! My order ORD-66459 has been pending forever, and my payment went through days ago! Fix this now!",billing,customer_support,payment_issues
+ecomm_e2dce7b1,i need help to swap something of purchase ORD-60223733,billing,returns_exchanges,exchange_request
+ecomm_ec0537bc,i want help to cancel purchase ORD-62985170,billing,order_management,order_cancellation
+ecomm_52f17a37,Tell me about this product: Great Buttery/Maple Pancake Syrup,general_inquiry,order_management,reorder_assistance
+ecomm_f1404586,"I need more of the Santo Domingo Dominican Ground Espresso Coffee, 10 Ounce Brick I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_5404225b,"This is unacceptable! I want to file a formal complaint about this entire fiasco with the LG 8kg Front Load Washer, ORD-94637, and the terrible service I've received.",complaint,customer_support,complaint_handling
+ecomm_4b42c8ae,i got to check the availability of items in store i need help,product_info,product_discovery,stock_availability
+ecomm_34558193,can I delete some article from order ORD-24142004?,billing,returns_exchanges,exchange_request
+ecomm_28ecf89f,Tell me about this product: Great sturdy wallet for my biker,product_info,product_discovery,similarity_search
+ecomm_8c788738,"I am absolutely furious about the garbage scratching post I received from Paws India! Order ORD-61624 is a complete joke. It's flimsy, the cat ripped it apart in two days, and it's nothing like your deceptive pictures. I want a full refund and I expect this to be handled immediately. This is unacceptable!",complaint,customer_support,complaint_handling
+ecomm_1a75e0cb,Tell me about this product: Captain Marvel box,general_inquiry,order_management,reorder_assistance
+ecomm_6bf48b0e,I cannot edit my delivery address,general_inquiry,customer_support,account_management
+ecomm_06e36ba9,"This is absolutely unacceptable! I ordered a Makita Angle Grinder (ORD-85651), and it arrived completely shattered. What kind of quality control are you running? I demand an immediate replacement, and I expect you to cover expedited shipping for your pathetic mistake. This is an industrial tool, not some toy!",complaint,customer_support,complaint_handling
+ecomm_7fe9d610,can you help me see the availability of fucking products in store?,product_info,product_discovery,stock_availability
+ecomm_40f08528,how do i lodge a consumer complaint,complaint,customer_support,complaint_handling
+ecomm_fb4696dd,I need to check in which cases can I request reimbursements,billing,returns_exchanges,return_refund
+ecomm_50b94a2f,I want help to lodge a consumer claim,complaint,customer_support,complaint_handling
+ecomm_5f1d6d01,"Hey, I just received my Prestige induction cooktop (order ID: ORD-12867) and it's not working at all. Can you help me out?",complaint,customer_support,complaint_handling
+ecomm_0eb86be2,Tell me about this product: cotton pjs for women,product_info,product_discovery,similarity_search
+ecomm_f94db9ce,"Hey, my payment for the Aashirvaad Multigrain Atta 5kg (ORD-86050) isn't going through. Can you help?",billing,customer_support,payment_issues
+ecomm_d086037d,"I need more of the 365 by Whole Foods Market, Blend Fiesta Shred Organic, 8 Ounce I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_f46aac29,Tell me about this product: Very pretty!!!,product_info,product_discovery,product_detail_qa
+ecomm_9e825fc8,can you help me see in what cases can I ask to be refunded?,billing,returns_exchanges,return_refund
+ecomm_b010a2f3,Tell me about this product: Super nice set of dish brushes!,general_inquiry,order_management,reorder_assistance
+ecomm_f05fd1da,I'd like to check out i need help,billing,customer_support,payment_issues
+ecomm_a7f20a4c,"Hey, I just got my Fluke 117 Multimeter, order ID ORD-69542, and it seems to be missing the test leads! This is super frustrating because I specifically ordered this model for a job starting tomorrow, and now I can't even use it. Did someone forget to pack them, or is this a known issue? I need a solution ASAP.",complaint,customer_support,complaint_handling
+ecomm_cf6df78f,I need to see in what cases can I request to be refunded,billing,returns_exchanges,return_refund
+ecomm_dc2ca686,Tell me about this product: Great Music...,product_info,product_discovery,product_detail_qa
+ecomm_b6b64cfa,Show me something similar to: River Island shawl collar padded coat in beige,product_info,product_discovery,similarity_search
+ecomm_097e650b,"Tell me about: BeneLabel Snack Jars 3-Piece Twist Lock Stackable Containers Travel, Formula Travel Container for Storing Milk, Protein Powder, Snacks, Travel Items, BPA Free(Blue, 28oz)",product_info,product_discovery,product_detail_qa
+ecomm_8c0ea76d,"Hey, my Makita angle grinder from order ORD-57640 just stopped working after only a month! What's up with that?",complaint,customer_support,complaint_handling
+ecomm_db9607a8,Tell me about this product: Made in USA,general_inquiry,order_management,reorder_assistance
+ecomm_014f20b2,Tell me about this product: Great alternative to traditional iron straighteners for your hair,product_info,product_discovery,product_detail_qa
+ecomm_4b22d082,Tell me about this product: Ramps,product_info,product_discovery,product_detail_qa
+ecomm_e821d83c,Tell me about this product: These are really yummy!,general_inquiry,order_management,reorder_assistance
+ecomm_c3af6b05,"I am absolutely LIVID! This Boldfit Yoga Mat I received from order ORD-18639 is an absolute joke. It's flimsy, slides all over the place, and is already showing signs of wear after just a couple of uses. This is completely unacceptable, and I expect an immediate resolution to this garbage product.",complaint,customer_support,complaint_handling
+ecomm_b230eda2,"Listen, I'm absolutely furious about the Stanley 94-248 tool kit I received from you. The quality is a complete joke, and several of the tools are already showing signs of wear *before* I've even properly used them! This is unacceptable, especially for something I intend to use professionally. I demand a full refund or a replacement immediately for order ORD-54304.",complaint,customer_support,complaint_handling
+ecomm_02f3bf60,I would like to speak with a customer service representative regarding this matter.,complaint,customer_support,human_handoff
+ecomm_1da495d4,Tell me about this product: It makes a good inexpensive snack for anyone,general_inquiry,order_management,reorder_assistance
+ecomm_dafe356b,Tell me about this product: Love this keyboard! Could use better instructions though,product_info,product_discovery,product_detail_qa
+ecomm_061b1dee,I need more of the Natural Himalayan Salt Lamp with Plastic Base in Classic Round Metal Basket with Dimmable Cord. I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_3fcd267a,Tell me about this product: Good quality - runs small.,product_info,product_discovery,similarity_search
+ecomm_f9cbca34,Tell me about this product: Amazing!!,product_info,product_discovery,product_detail_qa
+ecomm_8d77d972,Tell me about this product: No issues.,general_inquiry,order_management,reorder_assistance
+ecomm_6502c733,see invoices from Jessica Jones,general_inquiry,order_management,order_status
+ecomm_94ebd342,i have to find my bills from Rachel Jones,general_inquiry,order_management,order_status
+ecomm_11ec18f4,"I require assistance that seems to be beyond the capabilities of an automated system. I'm trying to track an order for Whiskas Tuna Cat Food 1.2kg, specifically order number #WHK-2023-56789. The tracking information hasn't updated in three days, and I'm concerned about its status. Could I please be connected with a human representative who can investigate this further for me?",complaint,customer_support,human_handoff
+ecomm_766d5c89,My order ID is ORD-17128. I require to speak with a human agent regarding the Amazon Basics Knife Set.,complaint,customer_support,human_handoff
+ecomm_d8b14b22,wanna make a fucking transfer i need assistance,billing,customer_support,payment_issues
+ecomm_ef869122,"Hey, I ordered an Xbox Series X (ORD-62213) and it still hasn't arrived. What's going on with my order?",complaint,customer_support,complaint_handling
+ecomm_10adc532,Show me something similar to: Columbia Flash Challenger cropped winbreaker jacket in peach Exclusive at ASOS,product_info,product_discovery,similarity_search
+ecomm_8d6611d3,"Given the nature of the problem and the steps I've already taken, I would appreciate it if I could speak with a human representative who can provide more in-depth assistance.",complaint,customer_support,human_handoff
+ecomm_897400ec,"Hey, I got the WOW Skin Science Vitamin C Serum and I'm wondering if I can change the shipping address for my order?",general_inquiry,account,account_management
+ecomm_3d247b6e,"Actually, how do I connect the gas cylinder to the stove?",general_inquiry,general_info,faq_answering
+ecomm_14c69e73,I'd like to make transfers can i get some help,billing,customer_support,payment_issues
+ecomm_06af075f,"I have to cancel a fucking item , how do I do it?",billing,order_management,order_cancellation
+ecomm_ab81c046,Tell me about: BM Premium 2-Pack of NP-85 Batteries and Charger Kit for FujiFilm FinePix S1 SL240 SL260 SL280 SL300 SL305 SL1000 Digital Camera,product_info,product_discovery,product_detail_qa
+ecomm_df28dffd,I need assistance to cancel purchase ORD-81083485,billing,order_management,order_cancellation
+ecomm_c04995da,"Tell me about: babygoal Reusable Cloth Diapers for Girls, Adjustable Washable Nappy 6pcs+ 6pcs Microfiber Inserts+One Wet Bag 6YDG08",product_info,product_discovery,product_detail_qa
+ecomm_6ea8eb66,"Tell me about: WeldingCity MIG Welding Gun Accessory Kit M33L (Tip-Nozzle-Diffuser-Liner) .035"" for 100-150 Amp Miller M-series M-100/150 (M-10/15) and Hobart H-series H-9/10",product_info,product_discovery,bundle_suggestions
+ecomm_2775eafa,can uhelp me to delete an item from purchase ORD-23438219,billing,returns_exchanges,exchange_request
+ecomm_cc70f920,Tell me about this product: nice looking,product_info,product_discovery,similarity_search
+ecomm_96289fd5,"Hey, I need to cancel my order for the Boldfit Yoga Mat. The order ID is ORD-23714.",billing,order_management,order_cancellation
+ecomm_19b395dd,"Hey, I'm having a super specific issue with my Corsair K70 RGB keyboard that I don't think a bot can help with. Can I talk to someone real?",complaint,customer_support,human_handoff
+ecomm_7c473373,i need help to see in what situationw can i ask for refunds,billing,returns_exchanges,return_refund
+ecomm_e13c097d,I need help trying to edit the shipping address,general_inquiry,customer_support,account_management
+ecomm_a35b7619,Tell me about this product: Stretchy,product_info,product_discovery,similarity_search
+ecomm_8491b471,"Tell me about this product: The product is just as advertised. The 5"" rise ...",general_inquiry,order_management,reorder_assistance
+ecomm_fcbb50d7,"I'd like to cancel a fucking order, how could I do it?",billing,order_management,order_cancellation
+ecomm_f56641a1,Tell me about this product: grocery gift for a friend,general_inquiry,order_management,reorder_assistance
+ecomm_8a4519f1,Tell me about this product: Very happy.,product_info,product_discovery,product_detail_qa
+ecomm_805d9d3e,I'd like to make a transfer i need assistance,billing,customer_support,payment_issues
+ecomm_3b47a096,Tell me about this product: This has good flavor,general_inquiry,order_management,reorder_assistance
+ecomm_4569ea1c,Tell me about this product: Large 2 layer non-paper towels,general_inquiry,order_management,reorder_assistance
+ecomm_99820acd,how can I make a complaint against your company?,complaint,customer_support,complaint_handling
+ecomm_0037a6a2,hlp seeing ur money back guarantee,billing,returns_exchanges,return_refund
+ecomm_c1d89747,how to look for my bill fdrom Anthony Taylor,general_inquiry,order_management,order_status
+ecomm_8f034332,can you help me to cancel a fucking item?,billing,order_management,order_cancellation
+ecomm_ba79d4e7,Show me something similar to: Hanes Adult ComfortWash Garment Dyed Short Sleeve Pocket Tee Lavender,product_info,product_discovery,similarity_search
+ecomm_83780dd3,"the address has changed, help me modify it",general_inquiry,customer_support,account_management
+ecomm_748fd534,"Dear Chatbot, I am writing to express my dissatisfaction with the Wonderchef Nutri-Blend Mixer, Order ID ORD-65512, which I recently purchased from your website. Upon its arrival, I found that the motor is excessively loud and the appliance consistently produces an unpleasant burning smell during operation, even for short periods. This has rendered the product unusable, and I am concerned about potential safety issues. I would appreciate it if you could advise me on the procedure for returning this defective",complaint,customer_support,complaint_handling
+ecomm_a4c610b8,Tell me about this product: puffin cereal,general_inquiry,order_management,reorder_assistance
+ecomm_012c96fa,Tell me about this product: Bad smell,product_info,product_discovery,bundle_suggestions
+ecomm_16c8971f,"What the hell is wrong with your shipping department?! I ordered the Minimalist 2% Salicylic Acid Serum, order ID ORD-62423, and it arrived completely shattered. This is absolutely unacceptable and frankly, a joke. Do you even bother to package your products with care, or do you just throw them in a box and hope for the best? I want a replacement sent out immediately, and I expect it to be properly packaged this time, or I'll be demanding",complaint,customer_support,complaint_handling
+ecomm_14f53064,Tell me about this product: 25 pound pet food storage,general_inquiry,order_management,reorder_assistance
+ecomm_f58a3fc9,Tell me about this product: Sally Field Rules,product_info,product_discovery,product_detail_qa
+ecomm_b44feab8,help with an address modification,general_inquiry,customer_support,account_management
+ecomm_067ee634,Book never arrived. ORD-51184,complaint,customer_support,complaint_handling
+ecomm_6d70e6d1,I need assistance to cancel purchase ORD-67082442,billing,order_management,order_cancellation
+ecomm_916d2330,i want help seeing the bill from Amanda Young,general_inquiry,order_management,order_status
+ecomm_b373034b,"I  have to make a payment, will you help me?",billing,customer_support,payment_issues
+ecomm_11a02bab,Tell me about this product: Flexible,product_info,product_discovery,product_detail_qa
+ecomm_0afe86cc,"This is absolutely unacceptable! I ordered a Trek Marlin 5 Mountain Bike, order ID ORD-42211, and what I received is a mangled pile of metal. It's clearly damaged, the frame is scratched, and the gears are completely messed up. You people need to get your act together and send me a replacement immediately, or I'm taking my business elsewhere and leaving the worst review possible. Fix this NOW!",complaint,customer_support,complaint_handling
+ecomm_8a896e40,Tell me about: Rpkey Silicone Keyless Entry Remote Control Key Fob Cover Case protector Replacement Fit For Honda Accord Accord Crosstour CR-V Civic Element Pilot OUCG8D-380H-A N5F-S0084A N5F-A05TAA(Rose red),product_info,product_discovery,product_detail_qa
+ecomm_a5c421b7,"Hey, I got my Nilkamal Garden Chair Set (ORD-76725) but one of the chairs arrived broken. What's the deal with that?",complaint,customer_support,complaint_handling
+ecomm_5a9b4b5c,Tell me about this product: Just the part I needed!,product_info,product_discovery,product_detail_qa
+ecomm_822561dc,I want to file a formal complaint and get this sorted out immediately. I expect a refund or a new pair of AirPods Pro sent out TODAY. This is unacceptable service!,complaint,customer_support,complaint_handling
+ecomm_ace72c0b,"The product I received appears to be damaged, and I would like to initiate a return or exchange for the WOW Skin Science Vitamin C Serum.",complaint,customer_support,complaint_handling
+ecomm_3f7a5450,"Hey, so I need to return that LG washing machine, order number ORD-48740. How do I go about getting a refund?",billing,returns_exchanges,return_refund
+ecomm_1df22fb6,is it posible to cancel a fucking product?,billing,order_management,order_cancellation
+ecomm_eff292fe,Tell me about this product: Ridiculously addictive,general_inquiry,order_management,reorder_assistance
+ecomm_7e434ac5,I am having some difficulty locating the nutritional information for the Whiskas Tuna Cat Food 1.2kg on your website. I've navigated to the product page but haven't found a detailed breakdown of ingredients or calorie content. Could you please connect me with a customer service representative who can assist me further with this query?,complaint,customer_support,human_handoff
+ecomm_ff2aa49b,how do I change my address?,general_inquiry,customer_support,account_management
+ecomm_0f0e9534,need to make fucking payments help me,billing,customer_support,payment_issues
+ecomm_5b4fc166,Tell me about this product: Not great,general_inquiry,order_management,reorder_assistance
+ecomm_ddf579d0,Tell me about this product: Fun,product_info,product_discovery,product_detail_qa
+ecomm_9ed87bab,"I just received my Campus Running Shoes, order ORD-49305, and I am absolutely LIVID! These are NOT the color I ordered, and the stitching is already coming undone. This is completely unacceptable for a supposedly new pair of shoes. What kind of garbage quality are you selling?! I demand a resolution for this immediately!",complaint,customer_support,complaint_handling
+ecomm_6a334587,need to see my bills from Rachel Williams,general_inquiry,order_management,order_status
+ecomm_ce8be11d,Show me something similar to: Roxy Peak Chic ski jacket in aqua,product_info,product_discovery,similarity_search
+ecomm_e2944588,"Yeah, I'm just getting super confused trying to figure out if it's been dispatched or not. Could you connect me to a human, please?",complaint,customer_support,human_handoff
+ecomm_887c41e3,Tell me about this product: Perfect for display use,product_info,product_discovery,product_detail_qa
+ecomm_70aac86b,"I need more of the Pets vv Cat Scratch Spray, Anti Scratch Cat Spray for Furniture & Plants, Cat Scratch Deterrent Spray for Cat Training Aids, Cat Spray for Indoor and Outdoor Use I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_ca99f1fd,"Hey there! I'm looking for the Philips Air Purifier AC1215, do you have that in stock? My budget is around ₹7999.",product_info,product_discovery,product_search
+ecomm_de3ff3eb,Tell me about this product: Great reflective harness!,general_inquiry,order_management,reorder_assistance
+ecomm_939ec0f4,"I need more of the Victorian Inn Instant Cappuccino, Reduced Sugar French Vanilla, 1.4 Pound (Pack of 2) I ordered before.",general_inquiry,order_management,reorder_assistance
+ecomm_3ec4308f,Tell me about this product: Pups love a couple flavors,general_inquiry,order_management,reorder_assistance
+ecomm_9282c06c,I'm having trouble finding the Dewalt 18V Cordless Screwdriver. Can you connect me with a human?,complaint,customer_support,human_handoff
+ecomm_e4db73ca,"Given the complexity, I would prefer to speak with a human representative who can provide more detailed support.",complaint,customer_support,human_handoff
+ecomm_96b1f284,I want to file a formal complaint about the poor quality of this Paws India Cat Scratching Post and demand a full refund or a replacement that actually lasts.,complaint,customer_support,complaint_handling
+ecomm_8805f695,Tell me about this product: Four Stars,general_inquiry,order_management,reorder_assistance
+ecomm_a7cc7322,help with adding several items to purchase ORD-34888418,billing,returns_exchanges,exchange_request
+ecomm_d0dc77f7,I need more of the Zoo Med 26389 Repti Giant Hammock I ordered before.,general_inquiry,order_management,reorder_assistance
+ecomm_90038e8d,"I want to cancel my order for the Daikin 1.5T 5-Star AC, order number ORD-36741.",billing,order_management,order_cancellation
+ecomm_731ee7b2,Show me something similar to: JDY cropped contrast padded jacket in chocolate,product_info,product_discovery,similarity_search
+ecomm_5786499c,"What the hell is going on with your reorder system? I need to replenish my stock of Bosch GSB 13 RE Drills, and your website is being completely useless right now. This is urgent; I can't afford these kinds of delays. Fix this immediately, or I'm taking my business elsewhere!",general_inquiry,order_management,reorder_assistance
+ecomm_780c028b,"Hey, I just received my Gardena watering can (ORD-55643) and it's cracked! What can I do about this?",complaint,customer_support,complaint_handling
+ecomm_5f593bad,"Good morning. I am interested in purchasing the Trixie Dog Leash and have a few questions regarding its specifications. Could you please confirm if this particular model features a reflective stitching for enhanced visibility during evening walks? Additionally, is the handle padded for owner comfort, and what is its maximum weight capacity considering my dog is quite strong?",product_info,product_discovery,product_detail_qa
+ecomm_41942a7f,can I update order ORD-63270536?,billing,returns_exchanges,exchange_request
+ecomm_9ce2b8e6,Tell me about this product: Hair Chronicles,product_info,product_discovery,product_detail_qa
+ecomm_d1321e15,i have got to see ur refund policy,billing,returns_exchanges,return_refund
+ecomm_761609a0,"Hi there, I got my Nilkamal Garden Chair Set (ORD-83756) today but it's missing some pieces. What do I do?",complaint,customer_support,complaint_handling
+ecomm_6f161cc8,assistance seeing your refund policy,billing,returns_exchanges,return_refund
+ecomm_f4d63bf9,"Hey, I need to return my Razer DeathAdder V3. My order ID is ORD-31808.",billing,returns_exchanges,return_refund
+ecomm_d2966485,Tell me about this product: Fun gift for any SpongeBob fan,general_inquiry,order_management,reorder_assistance
+ecomm_c74e9f58,I need help giving a quick look at the bill from Emily Harris,general_inquiry,order_management,order_status
+ecomm_bf5f0f75,Tell me about: SHGEEN 2Pack 4.0Ah Ni-Mh DW9094 Battery for Dewalt 14.4v Replacement Battery XRP DC9091 DW9091 DW9094 DE9038 DE9091 DE9092,product_info,product_discovery,bundle_suggestions
+ecomm_1b9328a4,"I have to cancel an item , could you help me?",billing,order_management,order_cancellation
